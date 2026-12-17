@@ -2,7 +2,7 @@
 
 > **作者：大肥鱼** —— 本项目由大肥鱼编写而成。
 
-一个用 **Godot 4.7** 制作的推箱子小游戏，内置 8 个示例关卡，并带有一个功能完整的「自制关卡编辑器」：可以自由绘制 1×1 ~ 64×64 的地图，摆放不可推动的墙、箱子、目标点和人物初始位置，自定义箱子是否必须进入对应编号的目标格，保存时自动检测关卡是否有解；还支持**按 8 位种子生成可复现的随机关卡**。所有自制关卡统一保存在同一个文件夹中。Windows 单文件独立版可在 [GitHub Releases（V1.0.0）](https://github.com/Rainluo-hub/SokobanDIY-BBF/releases/tag/V1.0.0) 下载（附件名 `SokobanDIY-BBF-V1.0.0-win64.exe`），从源码导出时输出到 `build/windows/推箱子工坊.exe`。
+一个用 **Godot 4.7** 制作的推箱子小游戏，内置 8 个示例关卡，并带有一个功能完整的「自制关卡编辑器」：可以自由绘制 1×1 ~ 64×64 的地图，摆放不可推动的墙、箱子、目标点和人物初始位置，自定义箱子是否必须进入对应编号的目标格，保存时自动检测关卡是否有解；还支持**按 8 位种子生成可复现的随机关卡**。所有自制关卡统一保存在同一个文件夹中。Windows 单文件独立版可在 [GitHub Releases（V1.0.0）](https://github.com/Rainluo-hub/SokobanDIY-BFF/releases/tag/V1.0.0) 下载（附件名 `SokobanDIY-BFF-V1.0.0-win64.exe`），从源码导出时输出到 `build/windows/推箱子工坊.exe`。
 
 ![主菜单](docs/screenshots/menu.png)
 
@@ -18,7 +18,7 @@
 
 **运行环境**：
 
-- **Windows 独立版（推荐，无需安装 Godot）**：从 [Releases V1.0.0](https://github.com/Rainluo-hub/SokobanDIY-BBF/releases/tag/V1.0.0) 下载单文件附件 `SokobanDIY-BBF-V1.0.0-win64.exe`（约 105 MB，已内嵌资源包，不需要 .NET 或任何第三方依赖），双击即可运行。如果本机自行从源码导出，程序位于 `build/windows/推箱子工坊.exe`；项目根目录的 `启动游戏.bat` 会优先启动这个独立版。首次启动时优先在 `%APPDATA%\DIY推箱子\` 下自动创建 `custom_levels/` 文件夹用于保存自制关卡；如果该位置不可写（例如从受限终端 / 沙箱启动），会自动改用程序同目录的 `custom_levels/`，仍不可写则改用 `%TEMP%\DIY推箱子\custom_levels\`，进度文件也随之保存到同级目录。
+- **Windows 独立版（推荐，无需安装 Godot）**：从 [Releases V1.0.0](https://github.com/Rainluo-hub/SokobanDIY-BFF/releases/tag/V1.0.0) 下载单文件附件 `SokobanDIY-BFF-V1.0.0-win64.exe`（约 105 MB，已内嵌资源包，不需要 .NET 或任何第三方依赖），双击即可运行。如果本机自行从源码导出，程序位于 `build/windows/推箱子工坊.exe`；项目根目录的 `启动游戏.bat` 会优先启动这个独立版。首次启动时优先在 `%APPDATA%\DIY推箱子\` 下自动创建 `custom_levels/` 文件夹用于保存自制关卡；如果该位置不可写（例如从受限终端 / 沙箱启动），会自动改用程序同目录的 `custom_levels/`，仍不可写则改用 `%TEMP%\DIY推箱子\custom_levels\`，进度文件也随之保存到同级目录。
 - **用 Godot 编辑器打开 / 从源码运行**：安装 Godot 4.7.x（标准版即可，GL Compatibility 渲染器，无需 .NET、无需任何第三方插件），在 Godot 项目管理器中导入本目录的 `project.godot`，然后按 `F5` 运行。Windows 下也可以双击 `用Godot编辑器打开.bat`（会尝试调用本机已安装的 Godot）。`启动游戏.bat` 在独立版不存在时会回退到本机的 Godot。
 - **命令行从源码运行**：
 
