@@ -1,0 +1,16 @@
+# Godot 4 编辑器 / 导入缓存
+.godot/
+
+# 构建输出（Windows 独立版作为 GitHub Release 附件发布）
+build/
+_dl/
+_scratch/
+
+# 运行时的自制关卡数据（保留统一文件夹占位）
+custom_levels/*
+!custom_levels/.gitkeep
+
+# 本地导出凭据与临时文件
+export_credentials.cfg
+*.tmp
+*.log

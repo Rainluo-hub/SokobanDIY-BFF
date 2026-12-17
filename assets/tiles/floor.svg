@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="floorBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFDDBE"/>
+      <stop offset="0.5" stop-color="#E9D5B3"/>
+      <stop offset="1" stop-color="#E0C8A2"/>
+    </linearGradient>
+    <linearGradient id="floorShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#8A6A3E" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆角地砖主体：四周留 1px 间隙感 -->
+  <rect x="1" y="1" width="62" height="62" rx="6" fill="url(#floorBase)"/>
+  <rect x="1" y="1" width="62" height="62" rx="6" fill="url(#floorShade)"/>
+  <!-- 顶部高光边 -->
+  <path d="M7.5 4 H56.5" fill="none" stroke="#FFF9EC" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <!-- 细腻木纹 -->
+  <g fill="none" stroke="#C7A678" stroke-linecap="round">
+    <path d="M6 14.5 C 14 13, 22 16.2, 30 14.8 S 47 13.2, 58 14.6" stroke-width="1.2" opacity="0.5"/>
+    <path d="M6 25.5 C 15 24, 24 27.2, 34 25.8 S 50 24.2, 58 25.6" stroke-width="1.1" opacity="0.42"/>
+    <path d="M6 37.5 C 14 36.2, 25 39.2, 35 37.8 S 49 36, 58 37.4" stroke-width="1.2" opacity="0.48"/>
+    <path d="M6 48.5 C 16 47.2, 24 50, 33 48.8 S 50 47, 58 48.4" stroke-width="1.1" opacity="0.42"/>
+  </g>
+  <!-- 木纤维短纹 -->
+  <g fill="none" stroke="#C7A678" stroke-linecap="round" opacity="0.35">
+    <path d="M12 19.5 C 18 18.8, 23 20, 29 19.2" stroke-width="1"/>
+    <path d="M36 31 C 41 30.2, 47 31.4, 52 30.6" stroke-width="1"/>
+    <path d="M11 43 C 16 42, 21 43.6, 27 42.8" stroke-width="1"/>
+    <path d="M39 54 C 44 53.2, 48 54.4, 53 53.6" stroke-width="1"/>
+  </g>
+  <!-- 底部内阴影 -->
+  <path d="M8 60.2 H56" fill="none" stroke="#B8945F" stroke-width="1.6" stroke-linecap="round" opacity="0.45"/>
+  <!-- 小钉点 -->
+  <g>
+    <circle cx="10" cy="10" r="1.5" fill="#AE8957" opacity="0.55"/>
+    <circle cx="54" cy="10" r="1.5" fill="#AE8957" opacity="0.55"/>
+    <circle cx="10" cy="54" r="1.5" fill="#AE8957" opacity="0.55"/>
+    <circle cx="54" cy="54" r="1.5" fill="#AE8957" opacity="0.55"/>
+    <circle cx="9.5" cy="9.5" r="0.6" fill="#FFF6E2" opacity="0.7"/>
+    <circle cx="53.5" cy="9.5" r="0.6" fill="#FFF6E2" opacity="0.7"/>
+    <circle cx="9.5" cy="53.5" r="0.6" fill="#FFF6E2" opacity="0.7"/>
+    <circle cx="53.5" cy="53.5" r="0.6" fill="#FFF6E2" opacity="0.7"/>
+  </g>
+</svg>

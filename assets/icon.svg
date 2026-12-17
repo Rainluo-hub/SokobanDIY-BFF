@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="iconBg" x1="0" y1="0" x2="0.45" y2="1">
+      <stop offset="0" stop-color="#274F7A"/>
+      <stop offset="0.42" stop-color="#142E4A"/>
+      <stop offset="1" stop-color="#0A1522"/>
+    </linearGradient>
+    <radialGradient id="iconAmberGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFB454" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#FFB454" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FFB454" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iconTealGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38D6C4" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#38D6C4" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#38D6C4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconRing" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#9AF7EC"/>
+      <stop offset="0.5" stop-color="#38D6C4"/>
+      <stop offset="1" stop-color="#1FA79A"/>
+    </linearGradient>
+    <linearGradient id="iconCrate" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFE2AA"/>
+      <stop offset="0.45" stop-color="#FFC56B"/>
+      <stop offset="1" stop-color="#EE8F3A"/>
+    </linearGradient>
+    <linearGradient id="iconBrace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE0AC"/>
+      <stop offset="1" stop-color="#EBA24E"/>
+    </linearGradient>
+    <linearGradient id="iconMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#73879B"/>
+      <stop offset="0.5" stop-color="#516273"/>
+      <stop offset="1" stop-color="#3A4856"/>
+    </linearGradient>
+  </defs>
+  <!-- 深蓝圆角方形底 -->
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#iconBg)"/>
+  <path d="M70 26 H186" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.14"/>
+  <circle cx="98" cy="88" r="62" fill="url(#iconAmberGlow)"/>
+  <circle cx="164" cy="170" r="58" fill="url(#iconTealGlow)"/>
+  <!-- 青色目标环 -->
+  <circle cx="128" cy="128" r="96" fill="#38D6C4" fill-opacity="0.06"/>
+  <circle cx="128" cy="128" r="96" fill="none" stroke="#38D6C4" stroke-opacity="0.16" stroke-width="22"/>
+  <circle cx="128" cy="128" r="96" fill="none" stroke="url(#iconRing)" stroke-width="7"/>
+  <circle cx="128" cy="128" r="74" fill="#38D6C4" fill-opacity="0.10"/>
+  <circle cx="128" cy="128" r="74" fill="none" stroke="#7BF1E3" stroke-opacity="0.40" stroke-width="2.6"/>
+  <!-- 环上四颗铆点 -->
+  <g>
+    <circle cx="60.1" cy="60.1" r="10" fill="#0C2438"/>
+    <circle cx="60.1" cy="60.1" r="6" fill="#7BF1E3"/>
+    <circle cx="195.9" cy="60.1" r="10" fill="#0C2438"/>
+    <circle cx="195.9" cy="60.1" r="6" fill="#7BF1E3"/>
+    <circle cx="60.1" cy="195.9" r="10" fill="#0C2438"/>
+    <circle cx="60.1" cy="195.9" r="6" fill="#7BF1E3"/>
+    <circle cx="195.9" cy="195.9" r="10" fill="#0C2438"/>
+    <circle cx="195.9" cy="195.9" r="6" fill="#7BF1E3"/>
+  </g>
+  <!-- 金色木箱 -->
+  <ellipse cx="128" cy="192" rx="56" ry="9" fill="#050D16" opacity="0.35"/>
+  <rect x="72" y="70" width="112" height="112" rx="22" fill="url(#iconCrate)" stroke="#5A3416" stroke-width="8"/>
+  <path d="M96 86 H160" fill="none" stroke="#FFF6E2" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+  <path d="M86 98 V138" fill="none" stroke="#FFF1D0" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+  <!-- X 加固木条 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M90 88 L166 164" stroke="#5A3416" stroke-width="19"/>
+    <path d="M166 88 L90 164" stroke="#5A3416" stroke-width="19"/>
+    <path d="M90 88 L166 164" stroke="url(#iconBrace)" stroke-width="12"/>
+    <path d="M166 88 L90 164" stroke="url(#iconBrace)" stroke-width="12"/>
+    <path d="M91.5 86.5 L165.5 162.5" stroke="#FFF3DA" stroke-width="2.6" stroke-linecap="round" opacity="0.6"/>
+    <path d="M164.5 86.5 L90.5 162.5" stroke="#FFF3DA" stroke-width="2.6" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <!-- 左上金属包角 -->
+  <rect x="79" y="77" width="28" height="22" rx="8" fill="url(#iconMetal)" stroke="#26323E" stroke-width="3.5"/>
+  <rect x="84" y="82" width="18" height="4" rx="2" fill="#FFFFFF" opacity="0.16"/>
+  <circle cx="93" cy="88" r="4.6" fill="#B4C5D6" stroke="#26323E" stroke-width="2.2"/>
+  <circle cx="91.6" cy="86.6" r="1.5" fill="#FFFFFF" opacity="0.8"/>
+  <!-- 右上金属包角 -->
+  <rect x="149" y="77" width="28" height="22" rx="8" fill="url(#iconMetal)" stroke="#26323E" stroke-width="3.5"/>
+  <rect x="154" y="82" width="18" height="4" rx="2" fill="#FFFFFF" opacity="0.16"/>
+  <circle cx="163" cy="88" r="4.6" fill="#B4C5D6" stroke="#26323E" stroke-width="2.2"/>
+  <circle cx="161.6" cy="86.6" r="1.5" fill="#FFFFFF" opacity="0.8"/>
+  <!-- 左下金属包角 -->
+  <rect x="79" y="153" width="28" height="22" rx="8" fill="url(#iconMetal)" stroke="#26323E" stroke-width="3.5"/>
+  <rect x="84" y="158" width="18" height="4" rx="2" fill="#FFFFFF" opacity="0.16"/>
+  <circle cx="93" cy="164" r="4.6" fill="#B4C5D6" stroke="#26323E" stroke-width="2.2"/>
+  <circle cx="91.6" cy="162.6" r="1.5" fill="#FFFFFF" opacity="0.8"/>
+  <!-- 右下金属包角 -->
+  <rect x="149" y="153" width="28" height="22" rx="8" fill="url(#iconMetal)" stroke="#26323E" stroke-width="3.5"/>
+  <rect x="154" y="158" width="18" height="4" rx="2" fill="#FFFFFF" opacity="0.16"/>
+  <circle cx="163" cy="164" r="4.6" fill="#B4C5D6" stroke="#26323E" stroke-width="2.2"/>
+  <circle cx="161.6" cy="162.6" r="1.5" fill="#FFFFFF" opacity="0.8"/>
+  <!-- 右上星芒 -->
+  <path d="M214 29 L216.8 37.2 L225 40 L216.8 42.8 L214 51 L211.2 42.8 L203 40 L211.2 37.2 Z" fill="#FFEDC4" opacity="0.95"/>
+  <circle cx="232" cy="62" r="2.5" fill="#FFE0A6" opacity="0.8"/>
+</svg>

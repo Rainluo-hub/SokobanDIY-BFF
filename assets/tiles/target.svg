@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="targetHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7BF1E3" stop-opacity="0.30"/>
+      <stop offset="0.6" stop-color="#38D6C4" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#38D6C4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="targetRing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AF7EC"/>
+      <stop offset="0.55" stop-color="#7BF1E3"/>
+      <stop offset="1" stop-color="#38D6C4"/>
+    </linearGradient>
+    <linearGradient id="targetGem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D6FDF8"/>
+      <stop offset="0.5" stop-color="#7BF1E3"/>
+      <stop offset="1" stop-color="#38D6C4"/>
+    </linearGradient>
+    <radialGradient id="targetDisc" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#7BF1E3" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#38D6C4" stop-opacity="0.10"/>
+    </radialGradient>
+  </defs>
+  <!-- 外层低透明度光晕 -->
+  <circle cx="32" cy="32" r="30" fill="url(#targetHalo)"/>
+  <circle cx="32" cy="32" r="21" fill="#38D6C4" fill-opacity="0.10" stroke="#38D6C4" stroke-width="5" stroke-opacity="0.28"/>
+  <!-- 主发光圆环 -->
+  <circle cx="32" cy="32" r="21" fill="none" stroke="url(#targetRing)" stroke-width="2.6"/>
+  <!-- 内圈半透明填充 -->
+  <circle cx="32" cy="32" r="13" fill="url(#targetDisc)" stroke="#7BF1E3" stroke-width="1.4" stroke-opacity="0.85"/>
+  <!-- 中央菱形 -->
+  <path d="M32 25 L38.5 32 L32 39 L25.5 32 Z" fill="url(#targetGem)" stroke="#0E5F5C" stroke-opacity="0.35" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="30.4" cy="30.2" r="1.3" fill="#FFFFFF" opacity="0.85"/>
+  <!-- 环上小点缀 -->
+  <circle cx="32" cy="11" r="1.5" fill="#D6FDF8" opacity="0.9"/>
+  <circle cx="32" cy="53" r="1.5" fill="#D6FDF8" opacity="0.9"/>
+</svg>

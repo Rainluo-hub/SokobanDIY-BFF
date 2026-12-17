@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="crateWood" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#E8B06C"/>
+      <stop offset="0.45" stop-color="#DDA05C"/>
+      <stop offset="1" stop-color="#B9773B"/>
+    </linearGradient>
+    <linearGradient id="crateBrace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EBB677"/>
+      <stop offset="1" stop-color="#C78646"/>
+    </linearGradient>
+    <linearGradient id="crateMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67798C"/>
+      <stop offset="0.5" stop-color="#4E5D6C"/>
+      <stop offset="1" stop-color="#3C4957"/>
+    </linearGradient>
+  </defs>
+  <!-- 底部投影 -->
+  <ellipse cx="32" cy="58.4" rx="25.5" ry="3.8" fill="#0B1623" opacity="0.28"/>
+  <!-- 圆角箱体 -->
+  <rect x="5" y="4.5" width="54" height="53" rx="5.5" fill="url(#crateWood)" stroke="#7A4A22" stroke-width="2.4"/>
+  <!-- 顶部高光条 -->
+  <path d="M11 8.8 H53" fill="none" stroke="#FFE9C9" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+  <!-- 竖向木板拼缝 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M19.5 9 V53" stroke="#8A5629" stroke-width="1.4" opacity="0.5"/>
+    <path d="M32 9 V53" stroke="#8A5629" stroke-width="1.4" opacity="0.5"/>
+    <path d="M44.5 9 V53" stroke="#8A5629" stroke-width="1.4" opacity="0.5"/>
+    <path d="M20.9 9.5 V52.5" stroke="#F8D2A0" stroke-width="1" opacity="0.35"/>
+    <path d="M33.4 9.5 V52.5" stroke="#F8D2A0" stroke-width="1" opacity="0.35"/>
+    <path d="M45.9 9.5 V52.5" stroke="#F8D2A0" stroke-width="1" opacity="0.35"/>
+  </g>
+  <!-- 两条斜向加固木条（X 形），端头压在金属包角下 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M15.5 14 L48.5 48" stroke="#7A4A22" stroke-width="10"/>
+    <path d="M48.5 14 L15.5 48" stroke="#7A4A22" stroke-width="10"/>
+    <path d="M15.5 14 L48.5 48" stroke="url(#crateBrace)" stroke-width="6.8"/>
+    <path d="M48.5 14 L15.5 48" stroke="url(#crateBrace)" stroke-width="6.8"/>
+    <path d="M17.6 13.8 L48 45.4" stroke="#FFE6C0" stroke-width="1.3" opacity="0.5"/>
+    <path d="M46.4 13.8 L16 45.4" stroke="#FFE6C0" stroke-width="1.3" opacity="0.5"/>
+  </g>
+  <!-- 左上金属包角 -->
+  <rect x="6.2" y="5.8" width="13.6" height="10.8" rx="3" fill="url(#crateMetal)" stroke="#26323E" stroke-width="1.3"/>
+  <rect x="8.2" y="7.2" width="9.6" height="2" rx="1" fill="#FFFFFF" opacity="0.16"/>
+  <circle cx="13" cy="11.6" r="2" fill="#A8BACB" stroke="#2C3946" stroke-width="0.9"/>
+  <circle cx="12.4" cy="11" r="0.7" fill="#FFFFFF" opacity="0.8"/>
+  <!-- 右上金属包角 -->
+  <rect x="44.2" y="5.8" width="13.6" height="10.8" rx="3" fill="url(#crateMetal)" stroke="#26323E" stroke-width="1.3"/>
+  <rect x="46.2" y="7.2" width="9.6" height="2" rx="1" fill="#FFFFFF" opacity="0.16"/>
+  <circle cx="51" cy="11.6" r="2" fill="#A8BACB" stroke="#2C3946" stroke-width="0.9"/>
+  <circle cx="50.4" cy="11" r="0.7" fill="#FFFFFF" opacity="0.8"/>
+  <!-- 左下金属包角 -->
+  <rect x="6.2" y="45.4" width="13.6" height="10.8" rx="3" fill="url(#crateMetal)" stroke="#26323E" stroke-width="1.3"/>
+  <rect x="8.2" y="46.8" width="9.6" height="2" rx="1" fill="#FFFFFF" opacity="0.16"/>
+  <circle cx="13" cy="51.2" r="2" fill="#A8BACB" stroke="#2C3946" stroke-width="0.9"/>
+  <circle cx="12.4" cy="50.6" r="0.7" fill="#FFFFFF" opacity="0.8"/>
+  <!-- 右下金属包角 -->
+  <rect x="44.2" y="45.4" width="13.6" height="10.8" rx="3" fill="url(#crateMetal)" stroke="#26323E" stroke-width="1.3"/>
+  <rect x="46.2" y="46.8" width="9.6" height="2" rx="1" fill="#FFFFFF" opacity="0.16"/>
+  <circle cx="51" cy="51.2" r="2" fill="#A8BACB" stroke="#2C3946" stroke-width="0.9"/>
+  <circle cx="50.4" cy="50.6" r="0.7" fill="#FFFFFF" opacity="0.8"/>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgBase" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#0B1623"/>
+      <stop offset="0.5" stop-color="#102235"/>
+      <stop offset="1" stop-color="#0E1D2E"/>
+    </linearGradient>
+    <radialGradient id="bgAmber" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFB454" stop-opacity="0.17"/>
+      <stop offset="0.45" stop-color="#FFB454" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFB454" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38D6C4" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#38D6C4" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#38D6C4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- 深海军蓝到深青蓝渐变 -->
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#bgBase)"/>
+  <!-- 左上琥珀光晕 / 右下青绿光晕 -->
+  <circle cx="140" cy="20" r="640" fill="url(#bgAmber)"/>
+  <circle cx="1490" cy="1000" r="640" fill="url(#bgTeal)"/>
+  <!-- 极淡网格 -->
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+    <path d="M100 0 V1000 M200 0 V1000 M300 0 V1000 M400 0 V1000 M500 0 V1000 M600 0 V1000 M700 0 V1000 M800 0 V1000 M900 0 V1000 M1000 0 V1000 M1100 0 V1000 M1200 0 V1000 M1300 0 V1000 M1400 0 V1000 M1500 0 V1000"/>
+    <path d="M0 100 H1600 M0 200 H1600 M0 300 H1600 M0 400 H1600 M0 500 H1600 M0 600 H1600 M0 700 H1600 M0 800 H1600 M0 900 H1600"/>
+  </g>
+  <!-- 极淡等高线圆环 -->
+  <g fill="none" stroke-width="1.6">
+    <g stroke="#7BF1E3" stroke-opacity="0.055">
+      <circle cx="1450" cy="40" r="160"/>
+      <circle cx="1450" cy="40" r="245"/>
+      <circle cx="1450" cy="40" r="330"/>
+      <circle cx="1450" cy="40" r="415"/>
+    </g>
+    <g stroke="#FFB454" stroke-opacity="0.05">
+      <circle cx="40" cy="980" r="170"/>
+      <circle cx="40" cy="980" r="265"/>
+      <circle cx="40" cy="980" r="360"/>
+      <circle cx="40" cy="980" r="455"/>
+    </g>
+  </g>
+  <!-- 极淡目标环装饰 -->
+  <g fill="none" stroke="#38D6C4" stroke-opacity="0.055" stroke-width="2">
+    <circle cx="300" cy="170" r="98"/>
+    <circle cx="300" cy="170" r="64"/>
+  </g>
+  <circle cx="300" cy="170" r="30" fill="#38D6C4" fill-opacity="0.045"/>
+  <circle cx="300" cy="170" r="8" fill="#38D6C4" fill-opacity="0.07"/>
+  <!-- 极淡木箱轮廓 -->
+  <g fill="none" stroke="#E9D5B3" stroke-opacity="0.06" stroke-width="2">
+    <g>
+      <rect x="80" y="770" width="150" height="150" rx="18"/>
+      <path d="M106 796 L204 894 M204 796 L106 894" stroke-opacity="0.045"/>
+    </g>
+    <g>
+      <rect x="250" y="835" width="110" height="110" rx="14"/>
+      <path d="M270 855 L340 925 M340 855 L270 925" stroke-opacity="0.045"/>
+    </g>
+    <g>
+      <rect x="1340" y="430" width="140" height="140" rx="16"/>
+      <path d="M1364 454 L1456 546 M1456 454 L1364 546" stroke-opacity="0.045"/>
+    </g>
+    <g>
+      <rect x="1380" y="760" width="120" height="120" rx="15"/>
+      <path d="M1405 785 L1475 855 M1475 785 L1405 855" stroke-opacity="0.045"/>
+    </g>
+  </g>
+</svg>
